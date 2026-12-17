@@ -1,0 +1,7 @@
+# Versions used for the results in results/v3 (Linux, CPU). Newer versions should also work.
+numpy>=2.2
+scipy>=1.15
+matplotlib>=3.10
+pyyaml>=6.0
+torch>=2.5
+pytest>=7.0

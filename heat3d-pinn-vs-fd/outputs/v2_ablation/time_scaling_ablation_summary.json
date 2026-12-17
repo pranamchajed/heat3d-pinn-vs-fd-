@@ -1,0 +1,134 @@
+{
+  "summary": {
+    "normalized_time": {
+      "l2_mean_pct": 7.560201858721676,
+      "l2_std_pct": 1.337569359052516,
+      "loss_mean": 0.005312751716701314,
+      "train_time_mean_s": 90.44397290000536,
+      "runs": [
+        {
+          "arm": "normalized_time",
+          "seed": 42,
+          "train_time_s": 88.98037410000688,
+          "final_total_loss": 0.0027483474696055055,
+          "final_pde_loss": 0.001091960002668202,
+          "final_ic_loss": 7.267337787197903e-05,
+          "final_bc_loss": 9.296536882175133e-05,
+          "rel_l2_pct": 6.6196229193427545
+        },
+        {
+          "arm": "normalized_time",
+          "seed": 123,
+          "train_time_s": 90.08295680000447,
+          "final_total_loss": 0.007498567138100043,
+          "final_pde_loss": 0.0034399062860757113,
+          "final_ic_loss": 0.00020809566194657236,
+          "final_bc_loss": 0.0001977704232558608,
+          "rel_l2_pct": 6.609181675481188
+        },
+        {
+          "arm": "normalized_time",
+          "seed": 789,
+          "train_time_s": 92.26858780000475,
+          "final_total_loss": 0.005691340542398393,
+          "final_pde_loss": 0.0028726747259497643,
+          "final_ic_loss": 0.0001420778571628034,
+          "final_bc_loss": 0.00013978872448205948,
+          "rel_l2_pct": 9.451800981341087
+        }
+      ]
+    },
+    "raw_time_physical": {
+      "l2_mean_pct": 99.6117594546087,
+      "l2_std_pct": 0.5174179078194427,
+      "loss_mean": 0.003413860764946245,
+      "train_time_mean_s": 91.31191843332878,
+      "runs": [
+        {
+          "arm": "raw_time_physical",
+          "seed": 42,
+          "train_time_s": 90.27814539999235,
+          "final_total_loss": 0.0024208529939642176,
+          "final_pde_loss": 4.74891894555185e-05,
+          "final_ic_loss": 0.00022048568644095212,
+          "final_bc_loss": 1.6850694009917788e-05,
+          "rel_l2_pct": 100.16393890248187
+        },
+        {
+          "arm": "raw_time_physical",
+          "seed": 123,
+          "train_time_s": 89.6481516000058,
+          "final_total_loss": 0.004115043873753166,
+          "final_pde_loss": 8.417010394623503e-05,
+          "final_ic_loss": 0.0003812248760368675,
+          "final_bc_loss": 2.186250094382558e-05,
+          "rel_l2_pct": 99.75148859749787
+        },
+        {
+          "arm": "raw_time_physical",
+          "seed": 789,
+          "train_time_s": 94.00945829998818,
+          "final_total_loss": 0.0037056854271213524,
+          "final_pde_loss": 0.00012453079398255795,
+          "final_ic_loss": 0.0003246059059165418,
+          "final_bc_loss": 3.350955739733763e-05,
+          "rel_l2_pct": 98.91985086384639
+        }
+      ]
+    },
+    "raw_time_rescaled": {
+      "l2_mean_pct": 591.1071669496283,
+      "l2_std_pct": 171.45972787574374,
+      "loss_mean": 5051.117840031783,
+      "train_time_mean_s": 83.64821553332149,
+      "runs": [
+        {
+          "arm": "raw_time_rescaled",
+          "seed": 42,
+          "train_time_s": 83.79445290000876,
+          "final_total_loss": 10.187515623867512,
+          "final_pde_loss": 7.93775749206543,
+          "final_ic_loss": 0.03631431236863136,
+          "final_bc_loss": 0.18866150081157684,
+          "rel_l2_pct": 410.73608655267685
+        },
+        {
+          "arm": "raw_time_rescaled",
+          "seed": 123,
+          "train_time_s": 80.93502329997136,
+          "final_total_loss": 11.045196883380413,
+          "final_pde_loss": 8.911368370056152,
+          "final_ic_loss": 0.05396675691008568,
+          "final_bc_loss": 0.1594160944223404,
+          "rel_l2_pct": 540.94541489719
+        },
+        {
+          "arm": "raw_time_rescaled",
+          "seed": 789,
+          "train_time_s": 86.21517039998434,
+          "final_total_loss": 15132.1208075881,
+          "final_pde_loss": 15031.9658203125,
+          "final_ic_loss": 9.616707801818848,
+          "final_bc_loss": 0.3987909257411957,
+          "rel_l2_pct": 821.6399993990182
+        }
+      ]
+    }
+  },
+  "environment": {
+    "python_version": "3.10.21",
+    "os": "Windows-10-10.0.26300-SP0",
+    "os_family": "Windows",
+    "architecture": "AMD64",
+    "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+    "logical_cpu_cores": 32,
+    "ram_total_gb": 15.21,
+    "numpy_version": "2.2.6",
+    "torch_version": "2.14.1+cpu",
+    "torch_cuda_available": false,
+    "torch_device": "cpu",
+    "numpy_precision": "float64",
+    "pinn_precision": "float32",
+    "torch_num_threads": 16
+  }
+}

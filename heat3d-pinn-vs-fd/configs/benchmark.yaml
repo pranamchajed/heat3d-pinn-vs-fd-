@@ -1,0 +1,47 @@
+# Benchmark configuration: Cooling Cube problem
+# All 6 faces T=0, uniform IC T_init=100
+# Matches the IEEE conference paper formulation
+
+domain:
+  L: 1.0          # cube side length (m)
+  Nx: 32
+  Ny: 32
+  Nz: 32
+
+material:
+  alpha: 1.0e-4   # thermal diffusivity (m^2/s)
+
+time:
+  t_end: 500.0    # simulation end time (s)
+  r_target: 0.15
+
+# Homogeneous Dirichlet BCs: T=0 on all faces
+boundary_conditions:
+  x_min: 0.0
+  x_max: 0.0
+  y_min: 0.0
+  y_max: 0.0
+  z_min: 0.0
+  z_max: 0.0
+
+initial_condition:
+  T_init: 100.0   # uniform initial temperature (°C)
+
+analytical:
+  n_terms: 30
+
+# PINN architecture (matches IEEE paper: 4 hidden layers x 64 units)
+pinn:
+  hidden_layers: 4
+  hidden_units: 64
+  activation: tanh
+  n_collocation: 5000
+  n_boundary_per_face: 500
+  n_initial: 1000
+  adam_epochs: 15000
+  adam_lr: 1.0e-3
+  lbfgs_iterations: 2000
+  lambda_pde: 1.0
+  lambda_ic: 10.0
+  lambda_bc: 10.0
+  checkpoint_every: 5000

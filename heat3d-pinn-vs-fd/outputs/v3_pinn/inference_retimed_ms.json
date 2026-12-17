@@ -1,0 +1,22 @@
+{
+ "hard_multi_mode_seed0": 15.515512000092713,
+ "hard_multi_mode_seed1": 15.463341999748081,
+ "hard_multi_mode_seed2": 14.83790950032926,
+ "hard_multi_mode_seed3": 14.561113999661757,
+ "hard_multi_mode_seed4": 14.980745499997283,
+ "hard_single_mode_seed0": 13.4474390001742,
+ "hard_single_mode_seed1": 12.777118000030896,
+ "hard_single_mode_seed2": 13.925782000569598,
+ "hard_single_mode_seed3": 12.615537500096252,
+ "hard_single_mode_seed4": 12.861725999755436,
+ "soft_multi_mode_seed0": 12.378908499613317,
+ "soft_multi_mode_seed1": 12.499819999902684,
+ "soft_multi_mode_seed2": 12.43895000015982,
+ "soft_multi_mode_seed3": 13.177271999666118,
+ "soft_multi_mode_seed4": 12.455524000415608,
+ "soft_single_mode_seed0": 12.520365999534988,
+ "soft_single_mode_seed1": 13.376972499827389,
+ "soft_single_mode_seed2": 13.424008500351192,
+ "soft_single_mode_seed3": 13.718426499963243,
+ "soft_single_mode_seed4": 13.198935000218626
+}

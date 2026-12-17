@@ -1,0 +1,48 @@
+# Domain
+domain:
+  L: 1.0          # cube side length (m)
+  Nx: 32          # grid points per axis
+  Ny: 32
+  Nz: 32
+
+# Material
+material:
+  alpha: 1.0e-4   # thermal diffusivity (m^2/s)
+
+# Time
+time:
+  t_end: 1000.0   # simulation end time (s)
+  r_target: 0.15  # target Fourier number (must be <= 1/6 for 3D FTCS)
+
+# Boundary conditions (Dirichlet, constant)
+boundary_conditions:
+  x_min: 100.0    # T at x=0 face (°C)
+  x_max: 0.0      # T at x=L face (°C)
+  y_min: 50.0     # T at y=0 face (°C)
+  y_max: 50.0     # T at y=L face (°C)
+  z_min: 50.0     # T at z=0 face (°C)
+  z_max: 50.0     # T at z=L face (°C)
+
+# Initial condition
+initial_condition:
+  T_init: 50.0    # uniform initial temperature (°C)
+
+# Analytical solution
+analytical:
+  n_terms: 50     # Fourier series terms per dimension
+
+# PINN (Week 2+)
+pinn:
+  hidden_layers: 6
+  hidden_units: 128
+  activation: tanh
+  n_collocation: 10000
+  n_boundary_per_face: 1000
+  n_initial: 2000
+  adam_epochs: 15000
+  adam_lr: 1.0e-3
+  lbfgs_iterations: 2000
+  lambda_pde: 1.0
+  lambda_ic: 1.0
+  lambda_bc: 1.0
+  checkpoint_every: 2000

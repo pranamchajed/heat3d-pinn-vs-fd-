@@ -1,0 +1,280 @@
+{
+  "fixed_horizon_benchmark": {
+    "L": 1.0,
+    "N": 20,
+    "alpha": 0.0001,
+    "t_end": 100.0,
+    "runs": [
+      {
+        "r_target": 0.15,
+        "r_actual": 0.14440000000000003,
+        "ratio_to_cfl": 0.8664000000000002,
+        "num_steps": 25,
+        "dt": 4.0,
+        "adi_rel_l2": 0.0006741931663715213,
+        "adi_linf": 0.0004962920060398446,
+        "adi_status": "BOUNDED",
+        "ftcs_status": "STABLE",
+        "ftcs_rel_l2": 0.0010847108584292422
+      },
+      {
+        "r_target": 0.5,
+        "r_actual": 0.4512500000000001,
+        "ratio_to_cfl": 2.707500000000001,
+        "num_steps": 8,
+        "dt": 12.5,
+        "adi_rel_l2": 0.0006742605834288253,
+        "adi_linf": 0.0004963416335778126,
+        "adi_status": "BOUNDED",
+        "ftcs_status": "STABLE",
+        "ftcs_rel_l2": 0.004906412317413923
+      },
+      {
+        "r_target": 1.0,
+        "r_actual": 0.9025000000000002,
+        "ratio_to_cfl": 5.415000000000002,
+        "num_steps": 4,
+        "dt": 25.0,
+        "adi_rel_l2": 0.0006747546636986673,
+        "adi_linf": 0.000496705339560588,
+        "adi_status": "BOUNDED",
+        "ftcs_status": "STABLE",
+        "ftcs_rel_l2": 0.010745300054424263
+      },
+      {
+        "r_target": 2.0,
+        "r_actual": 1.8050000000000004,
+        "ratio_to_cfl": 10.830000000000004,
+        "num_steps": 2,
+        "dt": 50.0,
+        "adi_rel_l2": 0.0006788049116028726,
+        "adi_linf": 0.000499686837679203,
+        "adi_status": "BOUNDED",
+        "ftcs_status": "STABLE",
+        "ftcs_rel_l2": 0.023286480443296537
+      },
+      {
+        "r_target": 5.0,
+        "r_actual": 3.6100000000000008,
+        "ratio_to_cfl": 21.660000000000007,
+        "num_steps": 1,
+        "dt": 100.0,
+        "adi_rel_l2": 0.0007128699836403035,
+        "adi_linf": 0.0005247630677279735,
+        "adi_status": "BOUNDED",
+        "ftcs_status": "STABLE",
+        "ftcs_rel_l2": 0.05262188566889295
+      },
+      {
+        "r_target": 10.0,
+        "r_actual": 3.6100000000000008,
+        "ratio_to_cfl": 21.660000000000007,
+        "num_steps": 1,
+        "dt": 100.0,
+        "adi_rel_l2": 0.0007128699836403035,
+        "adi_linf": 0.0005247630677279735,
+        "adi_status": "BOUNDED",
+        "ftcs_status": "STABLE",
+        "ftcs_rel_l2": 0.05262188566889295
+      },
+      {
+        "r_target": 20.0,
+        "r_actual": 3.6100000000000008,
+        "ratio_to_cfl": 21.660000000000007,
+        "num_steps": 1,
+        "dt": 100.0,
+        "adi_rel_l2": 0.0007128699836403035,
+        "adi_linf": 0.0005247630677279735,
+        "adi_status": "BOUNDED",
+        "ftcs_status": "STABLE",
+        "ftcs_rel_l2": 0.05262188566889295
+      },
+      {
+        "r_target": 50.0,
+        "r_actual": 3.6100000000000008,
+        "ratio_to_cfl": 21.660000000000007,
+        "num_steps": 1,
+        "dt": 100.0,
+        "adi_rel_l2": 0.0007128699836403035,
+        "adi_linf": 0.0005247630677279735,
+        "adi_status": "BOUNDED",
+        "ftcs_status": "STABLE",
+        "ftcs_rel_l2": 0.05262188566889295
+      },
+      {
+        "r_target": 100.0,
+        "r_actual": 3.6100000000000008,
+        "ratio_to_cfl": 21.660000000000007,
+        "num_steps": 1,
+        "dt": 100.0,
+        "adi_rel_l2": 0.0007128699836403035,
+        "adi_linf": 0.0005247630677279735,
+        "adi_status": "BOUNDED",
+        "ftcs_status": "STABLE",
+        "ftcs_rel_l2": 0.05262188566889295
+      }
+    ]
+  },
+  "fixed_steps_benchmark": {
+    "num_steps": 5,
+    "runs": [
+      {
+        "r": 0.15,
+        "ratio_to_cfl": 0.9,
+        "dt": 4.155124653739612,
+        "t_span": 20.77562326869806,
+        "rel_l2": 0.00014003049749074838,
+        "linf": 0.00013033160675057776,
+        "status": "BOUNDED"
+      },
+      {
+        "r": 0.5,
+        "ratio_to_cfl": 3.0,
+        "dt": 13.850415512465371,
+        "t_span": 69.25207756232686,
+        "rel_l2": 0.00046690853959184737,
+        "linf": 0.00037646389622592036,
+        "status": "BOUNDED"
+      },
+      {
+        "r": 1.0,
+        "ratio_to_cfl": 6.0,
+        "dt": 27.700831024930743,
+        "t_span": 138.50415512465372,
+        "rel_l2": 0.0009349686958644344,
+        "linf": 0.000614098060600865,
+        "status": "BOUNDED"
+      },
+      {
+        "r": 2.0,
+        "ratio_to_cfl": 12.0,
+        "dt": 55.401662049861486,
+        "t_span": 277.00831024930744,
+        "rel_l2": 0.0018861742407628264,
+        "linf": 0.0008220926112643134,
+        "status": "BOUNDED"
+      },
+      {
+        "r": 5.0,
+        "ratio_to_cfl": 30.0,
+        "dt": 138.50415512465372,
+        "t_span": 692.5207756232686,
+        "rel_l2": 0.005420011370997758,
+        "linf": 0.0006902938002726344,
+        "status": "BOUNDED"
+      },
+      {
+        "r": 10.0,
+        "ratio_to_cfl": 60.0,
+        "dt": 277.00831024930744,
+        "t_span": 1385.0415512465372,
+        "rel_l2": 0.023175706517997493,
+        "linf": 0.00037980279586385945,
+        "status": "BOUNDED"
+      },
+      {
+        "r": 20.0,
+        "ratio_to_cfl": 120.0,
+        "dt": 554.0166204986149,
+        "t_span": 2770.0831024930744,
+        "rel_l2": 0.36045910774320444,
+        "linf": 9.780565757979971e-05,
+        "status": "BOUNDED"
+      },
+      {
+        "r": 50.0,
+        "ratio_to_cfl": 300.0,
+        "dt": 1385.0415512465372,
+        "t_span": 6925.207756232686,
+        "rel_l2": 43320.47890221607,
+        "linf": 5.335186685538226e-05,
+        "status": "BOUNDED"
+      },
+      {
+        "r": 100.0,
+        "ratio_to_cfl": 600.0,
+        "dt": 2770.0831024930744,
+        "t_span": 13850.415512465372,
+        "rel_l2": 0.23348509572327228,
+        "linf": 0.00789252798981012,
+        "status": "BOUNDED"
+      }
+    ]
+  },
+  "nyquist_von_neumann_amplification": [
+    {
+      "r": 0.15,
+      "a_i": 0.6,
+      "xi": 0.1807009558488849,
+      "stable": true
+    },
+    {
+      "r": 0.5,
+      "a_i": 2.0,
+      "xi": 0.25,
+      "stable": true
+    },
+    {
+      "r": 1.0,
+      "a_i": 4.0,
+      "xi": 0.5555555555555556,
+      "stable": true
+    },
+    {
+      "r": 2.0,
+      "a_i": 8.0,
+      "xi": 0.808,
+      "stable": true
+    },
+    {
+      "r": 5.0,
+      "a_i": 20.0,
+      "xi": 0.9549211119459053,
+      "stable": true
+    },
+    {
+      "r": 10.0,
+      "a_i": 40.0,
+      "xi": 0.9870424360220279,
+      "stable": true
+    },
+    {
+      "r": 20.0,
+      "a_i": 80.0,
+      "xi": 0.9965177522090509,
+      "stable": true
+    },
+    {
+      "r": 50.0,
+      "a_i": 200.0,
+      "xi": 0.9994176459112434,
+      "stable": true
+    },
+    {
+      "r": 100.0,
+      "a_i": 400.0,
+      "xi": 0.9998522276861035,
+      "stable": true
+    }
+  ],
+  "mathematical_notes": {
+    "von_neumann_proof": "For any a_x, a_y, a_z >= 0: prod(1 + a_i/2) >= 1 + 1/2 sum(a_i). Therefore 2 prod(1 + a_i/2) - sum(a_i) >= 2 > 0, which guarantees sum(a_i) / prod(1 + a_i/2) < 2. Consequently, xi = 1 - sum(a_i)/prod(1 + a_i/2) strictly satisfies -1 < xi <= 1 unconditionally for all r > 0 under periodic/Cauchy BCs.",
+    "dirichlet_boundary_consistency": "Under homogeneous Dirichlet boundary conditions (T=0 on boundaries), intermediate boundary values satisfy T* = T** = T^{n+1} = 0 along all domain boundaries. Hence, no boundary splitting order reduction occurs, retaining O(dt^2 + dx^2) global temporal accuracy."
+  },
+  "environment": {
+    "python_version": "3.10.21",
+    "os": "Windows-10-10.0.26300-SP0",
+    "os_family": "Windows",
+    "architecture": "AMD64",
+    "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+    "logical_cpu_cores": 32,
+    "ram_total_gb": 15.21,
+    "numpy_version": "2.2.6",
+    "torch_version": "2.14.1+cpu",
+    "torch_cuda_available": false,
+    "torch_device": "cpu",
+    "numpy_precision": "float64",
+    "pinn_precision": "float32",
+    "torch_num_threads": 16
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "problem": {
+    "type": "3D_Gaussian_heat_packet",
+    "L": 1.0,
+    "N": 32,
+    "t_end": 50.0,
+    "alpha": 0.0001,
+    "T_max": 100.0,
+    "center": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "sigma": 0.1,
+    "boundary_compatibility_ratio": 3.7266531720786777e-06
+  },
+  "references": {
+    "spatial_discretization_l2_pct": 0.522601188165109,
+    "continuous_peak_T": 34.67220956409509,
+    "semidiscrete_peak_T": 35.006046690578984
+  },
+  "FTCS": {
+    "r_target": 0.15,
+    "r_actual": 0.14560606060606063,
+    "num_steps": 33,
+    "dt": 1.5151515151515151,
+    "err_temporal_l2_pct": 0.7297117101533306,
+    "err_total_l2_pct": 0.27235392673056247,
+    "err_total_linf": 0.15064948583624727
+  },
+  "ADI": [
+    {
+      "r_target": 0.15,
+      "r_actual": 0.14560606060606063,
+      "dt": 1.5151515151515151,
+      "num_steps": 33,
+      "wall_time": 0.06845270001213066,
+      "err_temporal_l2_pct": 0.002545105992644329,
+      "err_total_l2_pct": 0.5203489640331581,
+      "err_total_linf": 0.33220071397092,
+      "err_total_mae": 0.008553241074480128,
+      "peak_T": 35.00441027806601,
+      "min_T": 0.0
+    },
+    {
+      "r_target": 0.5,
+      "r_actual": 0.48050000000000004,
+      "dt": 5.0,
+      "num_steps": 10,
+      "wall_time": 0.020639399997889996,
+      "err_temporal_l2_pct": 0.027718056961452773,
+      "err_total_l2_pct": 0.49826570229359957,
+      "err_total_linf": 0.3161039002257482,
+      "err_total_mae": 0.008202132701379585,
+      "peak_T": 34.98831346432084,
+      "min_T": 0.0
+    },
+    {
+      "r_target": 1.0,
+      "r_actual": 0.9610000000000001,
+      "dt": 10.0,
+      "num_steps": 5,
+      "wall_time": 0.01098010002169758,
+      "err_temporal_l2_pct": 0.1112145351419894,
+      "err_total_l2_pct": 0.42784547322749455,
+      "err_total_linf": 0.2633229252334104,
+      "err_total_mae": 0.007158950877068128,
+      "peak_T": 34.9355324893285,
+      "min_T": 0.0
+    },
+    {
+      "r_target": 2.0,
+      "r_actual": 1.601666666666667,
+      "dt": 16.666666666666668,
+      "num_steps": 3,
+      "wall_time": 0.006961000006413087,
+      "err_temporal_l2_pct": 0.31197689322727595,
+      "err_total_l2_pct": 0.2913968339361042,
+      "err_total_linf": 0.1393070243654435,
+      "err_total_mae": 0.00563228128333046,
+      "peak_T": 34.811516588460535,
+      "min_T": 0.0
+    },
+    {
+      "r_target": 5.0,
+      "r_actual": 4.805000000000001,
+      "dt": 50.0,
+      "num_steps": 1,
+      "wall_time": 0.0030334999901242554,
+      "err_temporal_l2_pct": 3.807072258800411,
+      "err_total_l2_pct": 3.436877469572478,
+      "err_total_linf": 1.7775043479496446,
+      "err_total_mae": 0.06200829967873479,
+      "peak_T": 32.894705216145454,
+      "min_T": 0.0
+    },
+    {
+      "r_target": 10.0,
+      "r_actual": 4.805000000000001,
+      "dt": 50.0,
+      "num_steps": 1,
+      "wall_time": 0.002617699996335432,
+      "err_temporal_l2_pct": 3.807072258800411,
+      "err_total_l2_pct": 3.436877469572478,
+      "err_total_linf": 1.7775043479496446,
+      "err_total_mae": 0.06200829967873479,
+      "peak_T": 32.894705216145454,
+      "min_T": 0.0
+    }
+  ],
+  "environment": {
+    "python_version": "3.10.21",
+    "os": "Windows-10-10.0.26300-SP0",
+    "os_family": "Windows",
+    "architecture": "AMD64",
+    "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+    "logical_cpu_cores": 32,
+    "ram_total_gb": 15.21,
+    "numpy_version": "2.2.6",
+    "torch_version": "2.14.1+cpu",
+    "torch_cuda_available": false,
+    "torch_device": "cpu",
+    "numpy_precision": "float64",
+    "pinn_precision": "float32",
+    "torch_num_threads": 16
+  }
+}
